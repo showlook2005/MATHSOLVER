@@ -1,0 +1,12 @@
+{
+  "name": "mathsolve",
+  "version": "1.0.0",
+  "description": "MathSolve — Code Olympics 2026 Number Crunching Toolkit",
+  "scripts": {
+    "dev": "npx live-server code --port=3000 --open=index.html --no-browser=false",
+    "start": "npx live-server code --port=3000"
+  },
+  "keywords": ["math", "number-crunching", "python", "hackathon"],
+  "author": "Hackathon Raptors",
+  "license": "MIT"
+}
